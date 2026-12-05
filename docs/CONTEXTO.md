@@ -1,6 +1,6 @@
 # Contexto de Orbe Apps
 
-Actualizado: 26 nov 2026. Léelo antes de trabajar en este repositorio. Las reglas de diseño y de trabajo están en [`ESTILO.md`](ESTILO.md).
+Actualizado: 5 dic 2026. Léelo antes de trabajar en este repositorio. Las reglas de diseño y de trabajo están en [`ESTILO.md`](ESTILO.md).
 
 ## 1. Qué es
 
@@ -58,6 +58,10 @@ Este repositorio contiene:
 | 25 nov | **Demos con datos:** "Abrir la demo" usa `?demo` en Orbe Negocios (ferretería de ejemplo con todo encendido) y en Orbe Finanzas (dos meses de ejemplo). Sus datos van aparte (`orbe-negocios-demo` y `gastos-demo`) y nunca tocan datos reales. |
 | 25 nov | Catálogo (Dulce Hogar) y reservas (Barbería El Filo) aparecen junto a las 4 apps, con "Ver ejemplo" y "Cotizar". |
 | 25–26 nov | En lo visible se dice **"Apps"** (no "microapps") y **"Servicios"** (no "Planes"). La sección de Orbe Negocios y Finanzas se llama **"Nuestras apps"**. Hay **un solo botón de Instagram**, en el menú de arriba. |
+| 4 dic | **Orbe Apps coordina los productos de software** (Orbe Finanzas y Orbe Negocios): estándares, coordinación y documentación compartida. Cada producto conserva su repo, arquitectura, base de datos y decisiones. Auditorías y estándar en Notion › Documentación técnica · Orbe Apps. |
+| 5 dic | **Precios de los servicios: solo internos.** 17 / 49 / 89 son referencias para cotizar, no tarifas obligatorias; nunca se publican (web, Instagram, reels, carruseles, materiales). En público: «Cuéntanos qué necesita tu negocio y te preparamos una propuesta». Mantenimiento opcional de 7 al mes solo para catálogo y página (no aplica a apps listas). |
+| 5 dic | **Orbe Negocios: Plan Negocios 25 USD/mes y Plan Empresas 35 USD/mes** (precios oficiales del producto, aparte de los servicios). |
+| 5 dic | **"a-fuego" = nombre antiguo del proyecto de Supabase de Orbe Finanzas** (`homninhiimgcpkbqbycg`). Se conserva; no borrar, pausar ni desconectar. Cambiar su identificador exige un plan de migración aprobado. |
 
 **Precios vigentes (internos, para cotizar):** app lista 17 USD · catálogo con pedidos 49 USD · página de negocio 89 USD · app a medida desde 149 USD · mantenimiento 7 USD al mes. No usar otros. Están pendientes de aprobación: app completa desde 349, página de reservas, extras del catálogo, dominio y cambios de diseño. AVENOR no tiene precios aprobados.
 
