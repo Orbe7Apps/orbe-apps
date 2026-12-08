@@ -512,6 +512,8 @@ footer a { color: var(--ink); }
 .envios .btn { flex: 1 1 200px; justify-content: center; }
 .btn-correo { background: transparent; color: inherit; border: 1.5px solid currentColor; opacity: .9; }
 .btn-correo:hover { opacity: 1; }
+.btn-contacto { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px rgba(20,21,28,.22); }
+.btn-contacto:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
 .otro-canal { font-size: .92rem; opacity: .8; margin: 12px 0 0; }
 .otro-canal a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .micro-correo { text-align: center; margin-top: 22px; color: var(--muted); opacity: 1; }
@@ -745,7 +747,7 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
           <li>Cierre del día y caja por turnos</li><li>Reportes, Excel y PDF</li>
           <li>Tasa del día automática</li><li>Equipo con roles y PIN</li>
         </ul>
-        <div class="acc rev" style="--d:.24s"><a class="btn btn-luz" href="https://orbe7apps.github.io/orbe-negocios/?demo" target="_blank" rel="noopener">Abrir la demo</a></div>
+        <div class="acc rev" style="--d:.24s"><a class="btn btn-luz" href="https://orbe7apps.github.io/orbe-negocios/?demo" target="_blank" rel="noopener">Abrir la demo</a><a class="btn btn-contacto" href="#cotizar" data-plan="Orbe Negocios">Contactar</a></div>
       </div>
       <div>
         <div class="vitrina rev" style="--d:.1s">
@@ -774,7 +776,7 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
           <li>Varias monedas y tasas del día</li><li>Se instala como una app</li>
           <li>Escribe o dicta tus gastos</li><li>Importa el Excel de tu banco</li>
         </ul>
-        <div class="acc rev" style="--d:.24s"><a class="btn btn-luz" href="https://orbe7apps.github.io/Orbe-Finanzas/?demo" target="_blank" rel="noopener">Abrir la demo</a></div>
+        <div class="acc rev" style="--d:.24s"><a class="btn btn-luz" href="https://orbe7apps.github.io/Orbe-Finanzas/?demo" target="_blank" rel="noopener">Abrir la demo</a><a class="btn btn-contacto" href="#cotizar" data-plan="Orbe Finanzas">Contactar</a></div>
       </div>
       <div>
         <div class="vitrina solo rev" style="--d:.1s">
@@ -812,13 +814,13 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
       <p class="lead rev" style="--d:.14s">Cuéntame qué vendes y te respondo hoy con el precio exacto y una idea de cómo se vería.</p>
     </div>
     <form id="form" class="rev" style="--d:.1s">
-      <label for="negocio">Nombre del negocio<input id="negocio" required placeholder="Ej. Dulce Hogar Repostería" autocomplete="organization"></label>
+      <label for="negocio"><span id="negocio-txt">Nombre del negocio</span><input id="negocio" required placeholder="Ej. Dulce Hogar Repostería" autocomplete="organization"></label>
       <label for="plan">Qué necesitas
         <select id="plan">
-          <option>App lista</option><option>Catálogo con pedidos</option><option>Página de negocio</option><option>Página de reservas</option><option>App a medida</option><option>No sé todavía</option>
+          <option>App lista</option><option>Catálogo con pedidos</option><option>Página de negocio</option><option>Página de reservas</option><option>App a medida</option><option>Orbe Negocios</option><option>Orbe Finanzas</option><option>No sé todavía</option>
         </select>
       </label>
-      <label for="detalle">Qué vendes y dónde estás<textarea id="detalle" placeholder="Ej. Tortas y postres en Medellín, hoy vendo por Instagram"></textarea></label>
+      <label for="detalle"><span id="detalle-txt">Qué vendes y dónde estás</span><textarea id="detalle" placeholder="Ej. Tortas y postres en Medellín, hoy vendo por Instagram"></textarea></label>
       <div class="envios"><button class="btn btn-luz" type="submit" id="enviar">Enviar mensaje</button><button class="btn btn-correo" type="submit" id="enviar-correo">Enviar por correo</button></div>
       <p class="otro-canal">O escríbenos directo a <a href="mailto:orbeappsoficial@gmail.com">orbeappsoficial@gmail.com</a></p>
       <p class="aviso" id="aviso" hidden></p>
@@ -949,13 +951,24 @@ document.querySelectorAll('[data-micro]').forEach(b => b.addEventListener('click
 
 // Formulario
 document.getElementById('enviar').textContent = WHATSAPP ? "Enviar por WhatsApp" : INSTAGRAM ? "Enviar por Instagram" : "Enviar mensaje";
-document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => { document.getElementById('plan').value = a.dataset.plan; }));
+document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => { document.getElementById('plan').value = a.dataset.plan; ajustaNombre(); }));
+// Orbe Finanzas es personal: se pide el nombre de la persona, no el del negocio
+function ajustaNombre() {
+  const fin = document.getElementById('plan').value === 'Orbe Finanzas', n = document.getElementById('negocio');
+  document.getElementById('negocio-txt').textContent = fin ? 'Tu nombre' : 'Nombre del negocio';
+  n.placeholder = fin ? 'Ej. María Pérez' : 'Ej. Dulce Hogar Repostería';
+  n.autocomplete = fin ? 'name' : 'organization';
+  const d = document.getElementById('detalle');
+  document.getElementById('detalle-txt').textContent = fin ? 'Qué te gustaría saber' : 'Qué vendes y dónde estás';
+  d.placeholder = fin ? 'Ej. Quiero ordenar mis gastos en dólares y bolívares' : 'Ej. Tortas y postres en Medellín, hoy vendo por Instagram';
+}
+document.getElementById('plan').addEventListener('change', ajustaNombre);
 document.getElementById('form').addEventListener('submit', e => {
   e.preventDefault();
   const negocio = document.getElementById('negocio').value.trim();
   const plan = document.getElementById('plan').value;
   const detalle = document.getElementById('detalle').value.trim();
-  const texto = `Hola, vi tu página. Mi negocio es ${negocio}. Me interesa: ${plan}.${detalle ? ' ' + detalle : ''}`;
+  const texto = `Hola, vi tu página. ${plan === 'Orbe Finanzas' ? 'Me llamo' : 'Mi negocio es'} ${negocio}. Me interesa: ${plan}.${detalle ? ' ' + detalle : ''}`;
   const aviso = document.getElementById('aviso');
   if (e.submitter && e.submitter.id === 'enviar-correo' && CORREO) {
     location.href = 'mailto:' + CORREO + '?subject=' + encodeURIComponent('Cotización: ' + plan + ' · ' + negocio) + '&body=' + encodeURIComponent(texto);
