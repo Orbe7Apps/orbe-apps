@@ -1,6 +1,6 @@
 # Contexto de Orbe Apps
 
-Actualizado: 5 dic 2026. Léelo antes de trabajar en este repositorio. Las reglas de diseño y de trabajo están en [`ESTILO.md`](ESTILO.md).
+Actualizado: 8 dic 2026. Léelo antes de trabajar en este repositorio. Las reglas de diseño y de trabajo están en [`ESTILO.md`](ESTILO.md).
 
 ## 1. Qué es
 
@@ -45,6 +45,7 @@ Este repositorio contiene:
 - **`reservas/`:** `base/` + `barberia-el-filo/negocio.js`. **No tiene servidor:** muestra las horas del horario del negocio y la solicitud llega por WhatsApp; el negocio confirma. No hay disponibilidad en vivo.
 - **`contenido/`:** carruseles y reels de Instagram con sus fuentes y herramientas. La guía del agente de redes está en `.claude/skills/redes-orbe/`.
 - **`herramientas/pruebas/`:** scripts de Playwright para revisar la web (ver su `LEEME.md`).
+- **Capturas de "Nuestras apps" (`img/`):** salen de las demos (`?demo`) de Orbe Negocios y Orbe Finanzas. Se rehacen con `herramientas/pruebas/capturas-apps.js` (teléfono 600×1298, computadora 1400×875, video de Finanzas de 11,2 s en webm y mp4). Si cambian las cifras de la demo, ajustar las fichas flotantes (`.chip-flota`) de esa sección. Última vez: 8 dic 2026, con el nuevo aspecto de las dos apps.
 
 ## 4. Decisiones tomadas
 
