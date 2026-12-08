@@ -33,6 +33,7 @@ Este repositorio contiene:
   - Orden de secciones: portada → lo que quita tiempo → **Apps** (`#microapps`: 4 apps + catálogo + reservas) → catálogo (`#catalogo`) → reservas (`#reservas`) → **Servicios** (`#precios`) → cómo trabajamos → **Nuestras apps** (`#trabajos`: Orbe Negocios y Orbe Finanzas) → preguntas (`#preguntas`) → cotizar (`#cotizar`).
   - Menú fijo arriba (clase `.nav.pegado` al bajar). En el teléfono, el "Cotizar gratis" está en la barra fija de abajo (`.fijo`).
   - El formulario de cotizar envía por Instagram (copia el mensaje y abre el chat de @orbe.apps) o por correo.
+  - En "Nuestras apps", cada app tiene "Abrir la demo" y "Contactar". "Contactar" lleva al formulario con "Orbe Negocios" u "Orbe Finanzas" elegido en "Qué necesitas". Con Orbe Finanzas (app personal), el formulario pide "Tu nombre" en vez del nombre del negocio.
   - Las constantes `INSTAGRAM`, `CORREO` y `WHATSAPP` (vacía) están en el JS del final.
   - Portada: catálogo real dentro de un teléfono (iframe), con un anillo en dos capas SVG (`.orbita` detrás y `.orbita-frente` delante). La capa de adelante no bloquea los toques.
 - **`apps/`:** las 4 apps listas.
