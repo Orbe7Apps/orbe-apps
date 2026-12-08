@@ -518,6 +518,28 @@ footer a { color: var(--ink); }
 .otro-canal a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .micro-correo { text-align: center; margin-top: 22px; color: var(--muted); opacity: 1; }
 footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
+
+/* Portada formal y minimalista (8 dic 2026) */
+.hero.formal { display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 880px; margin-inline: auto; padding-block: 72px 96px; gap: 0; }
+.hero.formal h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.04; margin-top: 22px; max-width: 16ch; }
+.hero.formal .lead { max-width: 62ch; margin-top: 24px; font-size: 1.12rem; line-height: 1.65; }
+.hero.formal .acc { justify-content: center; margin-top: 34px; }
+.areas { list-style: none; padding: 0; margin: 64px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }
+.areas li { display: flex; flex-direction: column; gap: 6px; padding: 4px 18px; text-align: center; }
+.areas li + li { border-left: 1px solid rgba(255,255,255,.12); }
+.areas b { font: 700 1rem var(--display); color: var(--luz); }
+.areas span { font-size: .9rem; color: var(--luz2); line-height: 1.4; }
+.portada { background: radial-gradient(900px 500px at 50% 0%, #1d1946 0%, transparent 70%), #0b0a14 !important; }
+@media (max-width: 700px) {
+  .hero.formal { padding-block: 40px 56px; }
+  .hero.formal h1 { font-size: 2.35rem; margin-top: 18px; }
+  .hero.formal .lead { font-size: 1rem; margin-top: 18px; }
+  .hero.formal .acc { width: 100%; margin-top: 28px; }
+  .areas { grid-template-columns: 1fr 1fr; margin-top: 40px; row-gap: 22px; }
+  .areas li { padding: 2px 12px; }
+  .areas li + li { border-left: 0; }
+  .areas li:nth-child(even) { border-left: 1px solid rgba(255,255,255,.12); }
+}
 </style>
 </head>
 <body class="no-js">
@@ -537,29 +559,22 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
         <a class="btn btn-luz" href="#cotizar">Cotizar gratis</a>
       </div>
     </nav>
-    <div class="hero">
-      <div>
-        <div class="eti rev" style="color:var(--verde)">Páginas · catálogos · apps</div>
-        <h1 class="rev" style="--d:.08s;margin-top:18px">Tu negocio, <span class="gira">en órbita</span>.</h1>
-        <p class="lead rev" style="--d:.16s"><span class="txt-pc">Apps, catálogos y páginas web hechos para tu negocio: recibe pedidos por WhatsApp, agenda tus citas, lleva tus números en orden y todo lo que tu negocio necesite para crecer. Sin comisiones y con cotización gratis.</span><span class="txt-movil">Apps, catálogos y páginas web para tu negocio, y todo lo que necesite para crecer. Sin comisiones y con cotización gratis.</span></p>
-        <div class="acc rev" style="--d:.24s">
-          <a class="btn btn-luz" href="#cotizar">Cotizar gratis</a>
-          <a class="btn btn-borde" href="#microapps">Ver demos</a>
-        </div>
-        <div class="sellos rev" style="--d:.32s"><span>Cotización gratis</span><span>Sin comisiones</span><span>Toda Latinoamérica</span></div>
+    <div class="hero formal">
+      <div class="eti rev" style="color:var(--verde)">Soluciones digitales para negocios</div>
+      <h1 class="rev" style="--d:.08s">Tecnología a la medida de tu negocio.</h1>
+      <p class="lead rev" style="--d:.16s"><span class="txt-pc">En Orbe Apps diseñamos y desarrollamos aplicaciones, catálogos con pedidos, páginas web y sistemas a medida para empresas y emprendedores de Latinoamérica. Te acompañamos en cada etapa, desde el análisis hasta la puesta en marcha, con soluciones claras y pensadas para tu operación diaria.</span><span class="txt-movil">Diseñamos y desarrollamos apps, catálogos con pedidos, páginas web y sistemas a medida para negocios de Latinoamérica, con acompañamiento en cada etapa.</span></p>
+      <div class="acc rev" style="--d:.24s">
+        <a class="btn btn-luz" href="#cotizar">Cotizar gratis</a>
+        <a class="btn btn-borde" href="#precios">Ver servicios</a>
       </div>
-      <div class="escena rev" style="--d:.2s">
-        <svg class="orbita" viewBox="0 0 600 600" aria-hidden="true"><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#8f84ff" stop-opacity=".05"/><stop offset=".45" stop-color="#8f84ff" stop-opacity=".85"/><stop offset=".75" stop-color="#3ddc9f" stop-opacity=".7"/><stop offset="1" stop-color="#3ddc9f" stop-opacity=".05"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#3ddc9f" stop-opacity=".55"/><stop offset="1" stop-color="#3ddc9f" stop-opacity="0"/></radialGradient></defs><defs><clipPath id="cA"><rect x="-40" y="0" width="680" height="300"/></clipPath></defs><g transform="rotate(-22 300 300)" clip-path="url(#cA)"><ellipse cx="300" cy="300" rx="280" ry="95" fill="none" stroke="url(#g1)" stroke-width="2"/><circle r="3.2" fill="#3ddc9f" opacity="0.18"><animateMotion dur="10s" begin="-0.42s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="4.2" fill="#3ddc9f" opacity="0.28"><animateMotion dur="10s" begin="-0.3s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="5.4" fill="#3ddc9f" opacity="0.42"><animateMotion dur="10s" begin="-0.18s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="6.6" fill="#3ddc9f" opacity="0.6"><animateMotion dur="10s" begin="-0.08s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="15" fill="url(#halo)"><animateMotion dur="10s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="7.5" fill="#3ddc9f" stroke="#c9fbe6" stroke-width="2"><animateMotion dur="10s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle></g><g transform="rotate(-12 300 300)" clip-path="url(#cA)"><ellipse cx="300" cy="300" rx="220" ry="66" fill="none" stroke="#c9c0ff" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="1 7" stroke-linecap="round"/><circle r="4.5" fill="#c9c0ff"><animateMotion dur="16s" repeatCount="indefinite" path="M80 300 A220 66 0 1 1 520 300 A220 66 0 1 1 80 300"/></circle></g></svg>
-        <div class="tel-vivo"><div class="ventana"><iframe src="catalogos/dulce-hogar/" title="Catálogo de ejemplo de Dulce Hogar, se puede usar" loading="lazy"></iframe></div></div>
-        <svg class="orbita orbita-frente" viewBox="0 0 600 600" aria-hidden="true"><defs><clipPath id="cF"><rect x="-40" y="300" width="680" height="300"/></clipPath></defs><g transform="rotate(-22 300 300)" clip-path="url(#cF)"><ellipse cx="300" cy="300" rx="280" ry="95" fill="none" stroke="url(#g1)" stroke-width="2.4"/><circle r="3.2" fill="#3ddc9f" opacity="0.18"><animateMotion dur="10s" begin="-0.42s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="4.2" fill="#3ddc9f" opacity="0.28"><animateMotion dur="10s" begin="-0.3s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="5.4" fill="#3ddc9f" opacity="0.42"><animateMotion dur="10s" begin="-0.18s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="6.6" fill="#3ddc9f" opacity="0.6"><animateMotion dur="10s" begin="-0.08s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="15" fill="url(#halo)"><animateMotion dur="10s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle><circle r="7.5" fill="#3ddc9f" stroke="#c9fbe6" stroke-width="2"><animateMotion dur="10s" repeatCount="indefinite" path="M20 300 A280 95 0 1 0 580 300 A280 95 0 1 0 20 300"/></circle></g><g transform="rotate(-12 300 300)" clip-path="url(#cF)"><ellipse cx="300" cy="300" rx="220" ry="66" fill="none" stroke="#c9c0ff" stroke-opacity=".35" stroke-width="1.4" stroke-dasharray="1 7" stroke-linecap="round"/><circle r="4.5" fill="#c9c0ff"><animateMotion dur="16s" repeatCount="indefinite" path="M80 300 A220 66 0 1 1 520 300 A220 66 0 1 1 80 300"/></circle></g></svg>
-        <div class="etiqueta-viva"><i></i>Es un catálogo real. Tócalo y arma un pedido.</div>
-      </div>
+      <ul class="areas rev" style="--d:.32s" aria-label="Nuestros servicios">
+        <li><b>Apps para negocios</b><span>Inventario, citas, cuentas y más</span></li>
+        <li><b>Catálogos con pedidos</b><span>Pedidos ordenados por WhatsApp</span></li>
+        <li><b>Páginas web</b><span>Presencia profesional en internet</span></li>
+        <li><b>Desarrollo a medida</b><span>Sistemas según tu proceso</span></li>
+      </ul>
     </div>
   </div>
-  <div class="cinta" aria-hidden="true"><div class="pista">
-    <span>Pastelerías</span><span>Barberías</span><span>Salones de uñas</span><span>Tiendas de ropa</span><span>Comida casera</span><span>Bodegas</span><span>Cosmética natural</span><span>Veterinarias</span><span>Academias</span><span>Fotógrafos</span>
-    <span>Pastelerías</span><span>Barberías</span><span>Salones de uñas</span><span>Tiendas de ropa</span><span>Comida casera</span><span>Bodegas</span><span>Cosmética natural</span><span>Veterinarias</span><span>Academias</span><span>Fotógrafos</span>
-  </div></div>
 </header>
 
 <section>
@@ -887,7 +902,7 @@ document.querySelectorAll('[data-hasta]').forEach(n => {
 
 // En el teléfono las vitrinas y la portada giran un poco al bajar
 if (!quieto && !matchMedia('(hover: hover)').matches) {
-  const piezas = [...document.querySelectorAll('.vitrina, .escena')];
+  const piezas = [...document.querySelectorAll('.vitrina')];
   let pendiente = false;
   const mueve = () => {
     pendiente = false;

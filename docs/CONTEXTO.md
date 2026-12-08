@@ -35,7 +35,7 @@ Este repositorio contiene:
   - El formulario de cotizar envía por Instagram (copia el mensaje y abre el chat de @orbe.apps) o por correo.
   - En "Nuestras apps", cada app tiene "Abrir la demo" y "Contactar". "Contactar" lleva al formulario con "Orbe Negocios" u "Orbe Finanzas" elegido en "Qué necesitas". Con Orbe Finanzas (app personal), el formulario pide "Tu nombre" en vez del nombre del negocio.
   - Las constantes `INSTAGRAM`, `CORREO` y `WHATSAPP` (vacía) están en el JS del final.
-  - Portada: catálogo real dentro de un teléfono (iframe), con un anillo en dos capas SVG (`.orbita` detrás y `.orbita-frente` delante). La capa de adelante no bloquea los toques.
+  - Portada (desde 8 dic 2026, pedido de Guillermo): formal y minimalista, centrada sobre fondo oscuro con estrellas. Leyenda que describe los servicios, botones "Cotizar gratis" y "Ver servicios", y cuatro áreas (apps, catálogos, páginas web, desarrollo a medida). Ya no lleva el catálogo dentro de un teléfono ni la cinta de rubros; el catálogo de ejemplo sigue en su sección (`#catalogo`).
 - **`apps/`:** las 4 apps listas.
   - Base común en `apps/base/app.js` y `app.css`; cada app tiene su `.js`, `icono.svg`, manifiesto y `sw.js`.
   - Datos en el navegador (`localStorage`), sin servidor.
