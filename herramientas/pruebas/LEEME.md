@@ -8,7 +8,7 @@ python3 -m http.server 8795 &
 node herramientas/pruebas/paginas.js          # las 9 páginas: carga, errores, enlaces rotos, desbordes
 node herramientas/pruebas/web.js              # menú fijo, anclas, botones «Cotizar», enlaces, capturas completas
 node herramientas/pruebas/auditoria-movil.js  # peso, toques pequeños, letra chica, imágenes sin alt
-node herramientas/pruebas/capturas.js         # portada (anillo) y sello «Demo gratis»
+node herramientas/pruebas/capturas.js         # portada y sello «Demo gratis»
 NEGOCIOS=http://localhost:8796/ FINANZAS=http://localhost:8797/ node herramientas/pruebas/demos.js
 # rehacer capturas y video de «Nuestras apps» en img/ (necesita ffmpeg)
 FECHA=2026-12-17T15:00:00 NEGOCIOS=http://localhost:8796/ FINANZAS=http://localhost:8797/ node herramientas/pruebas/capturas-apps.js
