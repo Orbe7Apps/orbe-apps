@@ -10,6 +10,8 @@ node herramientas/pruebas/web.js              # menú fijo, anclas, botones «Co
 node herramientas/pruebas/auditoria-movil.js  # peso, toques pequeños, letra chica, imágenes sin alt
 node herramientas/pruebas/capturas.js         # portada (anillo) y sello «Demo gratis»
 NEGOCIOS=http://localhost:8796/ FINANZAS=http://localhost:8797/ node herramientas/pruebas/demos.js
+# rehacer capturas y video de «Nuestras apps» en img/ (necesita ffmpeg)
+FECHA=2026-12-17T15:00:00 NEGOCIOS=http://localhost:8796/ FINANZAS=http://localhost:8797/ node herramientas/pruebas/capturas-apps.js
 ```
 
 - `BASE=...` cambia la dirección (por defecto `http://localhost:8795/`).

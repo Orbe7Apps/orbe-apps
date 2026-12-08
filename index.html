@@ -142,7 +142,7 @@ section { padding-block: 110px; }
 .vitrina.solo { display: flex; justify-content: center; align-items: center; gap: 22px; }
 .vitrina.solo .movil { position: relative; right: auto; bottom: auto; width: 250px; }
 .vitrina.solo .movil:last-child { width: 210px; opacity: .85; transform: translateY(40px) rotate(4deg); animation-delay: -4s; }
-.puntos { display: flex; gap: 8px; margin-top: 22px; }
+.puntos { display: flex; gap: 16px; margin-top: 22px; }
 .puntos button { width: 9px; height: 9px; padding: 0; border-radius: 99px; border: 0; background: rgba(255,255,255,.25); transition: width .4s var(--suave), background .3s; cursor: pointer; }
 .puntos button.vis { width: 28px; background: var(--verde); }
 .puntos-wrap { display: flex; align-items: center; gap: 14px; color: var(--luz2); font-size: .9rem; font-weight: 600; }
@@ -226,7 +226,7 @@ section { padding-block: 110px; }
 .txt-movil { display: none; }
 /* Toques cómodos y letra legible */
 .puntos button { position: relative; }
-.puntos button::before { content: ""; position: absolute; inset: -16px -6px; }
+.puntos button::before { content: ""; position: absolute; inset: -18px -8px; }
 .faq summary { min-height: 44px; align-items: center; }
 .micro-tag, .plan .chip { font-size: 12.5px !important; }
 .fijo { display: none; position: fixed; z-index: 20; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); justify-content: center; transform: translateY(140%); transition: transform .45s var(--suave); }
@@ -455,7 +455,7 @@ h2 { font-weight: 800; }
 .precio-sello .sello-centro b { font-size: 1.75rem; line-height: 1; letter-spacing: -.03em; }
 .precio-sello .sello-centro small { font-size: .72rem; line-height: 1; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; padding-left: .2em; }
 .precio-sello .sello-play { width: 22px; height: 22px; padding: 5px; border-radius: 50%; background: rgba(139,224,189,.16); box-sizing: border-box; margin: 0; }
-@media (max-width: 700px) { .precio-sello .sello-centro { gap: 4px; } .precio-sello .sello-centro b { font-size: 1.4rem; } .precio-sello .sello-centro small { font-size: .66rem; } .precio-sello .sello-play { width: 18px; height: 18px; padding: 4px; } }
+@media (max-width: 700px) { .precio-sello .sello-centro { gap: 4px; } .precio-sello .sello-centro b { font-size: 1.4rem; } .precio-sello .sello-centro small { font-size: .78rem; } .precio-sello .sello-play { width: 18px; height: 18px; padding: 4px; } }
 .micro-paso { border-style: solid; }
 .micro-paso b { background: var(--ink); font-family: var(--cifra); }
 .suscrip { color: var(--ink); }
@@ -738,7 +738,7 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
       <div class="texto">
         <span class="tipo rev">App completa · negocios</span>
         <h3 class="rev" style="--d:.06s">Orbe Negocios</h3>
-        <p class="rev" style="--d:.12s">La caja, el inventario y los números de un negocio pequeño en un solo lugar. Cobra con las formas de pago de cada país y funciona sin internet.</p>
+        <p class="rev" style="--d:.12s">La caja, el inventario y los números de un negocio pequeño en un solo lugar. Cobra en dólares y en moneda local con la tasa del día, y funciona sin internet.</p>
         <ul class="funciones rev" style="--d:.18s">
           <li>Vender con pago mixto y vuelto</li><li>Fiados, abonos y recordatorios</li>
           <li>Inventario con mínimo y reposición</li><li>Gastos y cuentas por pagar</li>
@@ -749,11 +749,11 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
       </div>
       <div>
         <div class="vitrina rev" style="--d:.1s">
-          <div class="chip-flota" style="left:-4%;top:0;animation-delay:-2s"><span class="punto"></span><span><small>Vendido hoy</small><b>$67.05</b></span></div>
-          <div class="chip-flota" style="right:-2%;bottom:-6%;animation-delay:-4s"><svg class="anillo" viewBox="0 0 40 40" style="--p:46"><circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5"/><circle cx="20" cy="20" r="16" fill="none" stroke="#3ddc9f" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(-90 20 20)"/></svg><span><small>De tu promedio</small><b>54%</b></span></div>
-          <div class="pc"><div class="barra"><i></i><i></i><i></i></div><img src="img/negocios-pc.webp" alt="Panel de Orbe Negocios en computadora con ventas del día y de los últimos 30 días" loading="lazy" width="1400" height="875"></div>
+          <div class="chip-flota" style="left:-4%;top:0;animation-delay:-2s"><span class="punto"></span><span><small>Vendido hoy</small><b>$471,85</b></span></div>
+          <div class="chip-flota" style="right:-2%;bottom:-6%;animation-delay:-4s"><svg class="anillo" viewBox="0 0 40 40" style="--p:67"><circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5"/><circle cx="20" cy="20" r="16" fill="none" stroke="#3ddc9f" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(-90 20 20)"/></svg><span><small>Ganancia de hoy</small><b>33 %</b></span></div>
+          <div class="pc"><div class="barra"><i></i><i></i><i></i></div><img src="img/negocios-pc.webp" alt="Panel de Orbe Negocios en computadora con lo vendido hoy, la ganancia y las ventas de los últimos 30 días" loading="lazy" width="1400" height="875"></div>
           <div class="movil" data-carrusel="neg"><div class="pantallas">
-            <img class="vis" src="img/negocios-hoy.webp" alt="Pantalla Hoy: vendido hoy y tareas del día" loading="lazy">
+            <img class="vis" src="img/negocios-hoy.webp" alt="Pantalla Hoy: vendido hoy, ganancia y ventas por hora" loading="lazy">
             <img src="img/negocios-vender.webp" alt="Pantalla para vender con productos" loading="lazy">
             <img src="img/negocios-inventario.webp" alt="Inventario con existencias y ganancia" loading="lazy">
             <img src="img/negocios-reportes.webp" alt="Reportes con ventas, gastos y ganancia" loading="lazy">
@@ -772,18 +772,19 @@ footer .contactos { display: inline-flex; gap: 18px; flex-wrap: wrap; }
           <li>Cuentas en anillos, también en 3D</li><li>Metas que se llenan solas</li>
           <li>En qué se va tu dinero</li><li>Asistente que responde dudas</li>
           <li>Varias monedas y tasas del día</li><li>Se instala como una app</li>
+          <li>Escribe o dicta tus gastos</li><li>Importa el Excel de tu banco</li>
         </ul>
         <div class="acc rev" style="--d:.24s"><a class="btn btn-luz" href="https://orbe7apps.github.io/Orbe-Finanzas/?demo" target="_blank" rel="noopener">Abrir la demo</a></div>
       </div>
       <div>
         <div class="vitrina solo rev" style="--d:.1s">
-          <div class="chip-flota" style="left:0;top:6%;animation-delay:-1s"><svg class="anillo" viewBox="0 0 40 40" style="--p:40"><circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5"/><circle cx="20" cy="20" r="16" fill="none" stroke="#0e9aa7" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(-90 20 20)"/></svg><span><small>Viaje a la playa</small><b>60%</b></span></div>
-          <div class="chip-flota" style="right:0;bottom:10%;animation-delay:-3.5s"><span class="punto"></span><span><small>Ahorrado este mes</small><b>$360,00</b></span></div>
+          <div class="chip-flota" style="left:0;top:6%;animation-delay:-1s"><svg class="anillo" viewBox="0 0 40 40" style="--p:55"><circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="5"/><circle cx="20" cy="20" r="16" fill="none" stroke="#0e9aa7" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(-90 20 20)"/></svg><span><small>Viaje a Mérida</small><b>45 %</b></span></div>
+          <div class="chip-flota" style="right:0;bottom:10%;animation-delay:-3.5s"><span class="punto"></span><span><small>Libre para usar</small><b>$1.912,96</b></span></div>
           <div class="movil" data-carrusel="fin"><div class="pantallas">
-            <video class="vis" data-dur="11200" preload="auto" muted loop playsinline poster="img/finanzas-cuentas.webp" aria-label="Orbe Finanzas en uso: cuentas con su gráfico y en qué se va el dinero"><source src="img/finanzas-cuentas.webm" type="video/webm"><source src="img/finanzas-cuentas.mp4" type="video/mp4"></video>
+            <video class="vis" data-dur="11200" preload="auto" muted loop playsinline poster="img/finanzas-cuentas.webp" aria-label="Orbe Finanzas en uso: saldo total, cuentas en anillos y en qué se va el dinero"><source src="img/finanzas-cuentas.webm" type="video/webm"><source src="img/finanzas-cuentas.mp4" type="video/mp4"></video>
             <img src="img/finanzas-historial.webp" alt="Historial de ingresos y gastos" loading="lazy">
           </div></div>
-          <div class="movil"><div class="pantallas"><img class="vis" src="img/finanzas-ahorro.webp" alt="" loading="lazy"></div></div>
+          <div class="movil"><div class="pantallas"><img class="vis" src="img/finanzas-pagos.webp" alt="Pagos del mes con su calendario" loading="lazy"></div></div>
         </div>
         <div class="puntos-wrap" style="justify-content:center"><div class="puntos" data-puntos="fin"></div><span data-nombre="fin">Cuentas en acción</span></div>
       </div>
